@@ -13,9 +13,7 @@ Android Color Picker is a simple way to pick an RGB color.
 
 ## 2) In your MainActivity (or whatever)
 
-`ColorPicker cp = (ColorPicker) findViewById(R.id.main_colorPicker);`
-
-`        button.setOnClickListener(new View.OnClickListener() {`
+`        findViewById(R.id.main_confirm).setOnClickListener(new View.OnClickListener() {`
             `@Override`
             `public void onClick(View view) {`
                 `ColorPicker.RGB rgb = cp.getRGBColor();`
