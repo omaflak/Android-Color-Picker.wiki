@@ -4,8 +4,6 @@ Android Color Picker is a simple way to pick an RGB color.
 
 ![Sample](https://github.com/omaflak/Android-Color-Picker/blob/master/Screenshot.png)
 
-**### HOW TO USE**
-
 ## 1) Add the required XML code
 
 `<me.aflak.colorpicker.ColorPicker
@@ -16,6 +14,7 @@ Android Color Picker is a simple way to pick an RGB color.
 ## 2) In your MainActivity (or whatever)
 
 `ColorPicker cp = (ColorPicker) findViewById(R.id.main_colorPicker);`
+
 `        button.setOnClickListener(new View.OnClickListener() {`
             `@Override`
             `public void onClick(View view) {`
