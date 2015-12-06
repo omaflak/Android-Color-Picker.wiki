@@ -22,4 +22,4 @@ Android Color Picker is a simple way to pick an RGB color.
         }
     });
 
-3) DONE ;-)
+## 3) DONE ;-)
